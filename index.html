@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Her Little Universe</title>
+<meta name="claude:search" content="A cinematic 3D photo experience with floating photographs, a draggable circular carousel, personality scenes and a finale. Scroll to fly through, tap a photo to open it, and add your own pictures. Dark purple and pink 3D gallery or photo tribute.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,500&family=DM+Sans:wght@300;400&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="c" aria-label="3D photo universe"></canvas>
+<main>
+<section><h1>HER LITTLE UNIVERSE</h1><p>Every picture has a story. Every expression has a meaning.</p><div class="row"><button id="enter">ENTER</button></div></section>
+<section><h2>Her constellation</h2><p>Tap any photograph to bring it closer.</p><div class="row" id="cats"></div><div id="photoFallback" aria-label="Photo collection"></div></section>
+<section><h2>The orbit</h2><p>Drag sideways to turn it, or use the arrows.</p><div class="row"><button id="left" aria-label="Rotate left">←</button><button id="right" aria-label="Rotate right">→</button></div></section>
+<section class="side"><h2>A HEART OF GOLD</h2><p>“A heart that carries kindness even when words cannot express it.”</p></section>
+<section class="side r"><h2>THE LITTLE STORM</h2><p>“A little anger, a lot of emotions and endless goodness.”</p></section>
+<section class="side"><h2>EFFORTLESSLY BEAUTIFUL</h2><p>“Her beauty lives in her smile, expressions and natural charm.”</p></section>
+<section class="side r"><h2>LOST IN THOUGHTS</h2><p>“A beautiful mind with a thousand different thoughts.”</p></section>
+<section class="side"><h2>BEAUTIFULLY UNPREDICTABLE</h2><p>“Sometimes confusing, always interesting, and completely unique.”</p></section>
+<section class="side r"><h2>THE SOFT SIDE</h2><p>“Behind her strong reactions is a heart that feels deeply.”</p></section>
+<section><h1>ONE OF A KIND.</h1><p>Kind by heart. Beautiful by nature. Strong in emotions. Unique in every little detail.</p><h2 style="font-size:clamp(1.2rem,3vw,2rem);margin-top:16px;color:var(--pink)">THAT’S HER. THAT’S HER UNIVERSE.</h2></section>
+</main>
+<div class="overlay" id="view" role="dialog"><img id="big" alt=""><h2 id="vt"></h2><p id="vd" style="margin:auto"></p><div class="row"><button id="prev">Previous</button><button id="close">Close</button><button id="next">Next</button></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/part1.js"></script>
+<div id="veil"></div><div id="loader" role="status">PREPARING HER UNIVERSE<div id="bar"></div></div><div id="ring"></div><canvas id="dust2"></canvas>
+<script src="js/part2.js"></script>
+
+<div id="hcap"></div><footer><canvas></canvas><h3>MADE OF MOMENTS. MADE OF HER.</h3><p>HER LITTLE UNIVERSE</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/part3.js"></script>
+
+<script src="js/part4.js"></script></body></html>

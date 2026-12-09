@@ -1,0 +1,1 @@
+Copy photos here, e.g. photo1.jpg, then list them in js/photos.js
